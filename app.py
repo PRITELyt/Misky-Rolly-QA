@@ -132,7 +132,7 @@ class Handler(BaseHTTPRequestHandler):
         elif p=='/confirmed':
             d=self.store.order(*self.s['last']) if self.s['last'] else None
             if not d:return self.error('No hay confirmación en esta sesión.',404)
-            self.page('Confirmación',f'<div class="panel"><div class="alert ok">Pedido registrado correctamente</div><h1>¡Gracias por tu pedido!</h1><h2 data-testid="order-code">{esc(d["code"])}</h2><p>Clave privada de consulta: <strong data-testid="order-token">{esc(d["token"])}</strong></p><p>Guarda ambos datos para consultar el estado.</p><p>Recojo: {esc(d["slot"])} · Total: {money(d["total"])}</p><span class="badge">{esc(d["status"])}</span><p><a class="btn" href="/track">Consultar pedido</a></p></div>')
+            self.page('Confirmación',f'<div class="panel"><div class="alert ok" role="alert">Pedido registrado correctamente</div><h1>¡Gracias por tu pedido!</h1><h2 data-testid="order-code">{esc(d["code"])}</h2><p>Clave privada de consulta: <strong data-testid="order-token">{esc(d["token"])}</strong></p><p>Guarda ambos datos para consultar el estado.</p><p>Recojo: {esc(d["slot"])} · Total: {money(d["total"])}</p><span class="badge">{esc(d["status"])}</span><p><a class="btn" href="/track">Consultar pedido</a></p></div>')
         elif p=='/track':self.track()
         elif p=='/login':
             f=self.form('/login','<label for="password">Contraseña</label><input id="password" type="password" name="password" required><p><button>Ingresar</button></p>'); self.page('Administración',f'<div class="panel"><h1>Acceso del personal</h1><p>Entorno académico local.</p>{f}</div>')
@@ -153,7 +153,7 @@ class Handler(BaseHTTPRequestHandler):
             self.page('Detalle de pedido',f'<div class="panel"><h1>{esc(d["code"])}</h1><p>{esc(d["name"])} · {esc(d["phone"])} · {esc(d["slot"])}</p>'+''.join(f'<p>{esc(i["name"])} × {i["qty"]} · {money(i["price"]*i["qty"])}</p>' for i in d['items'])+f'<h2>Total: {money(d["total"])}</h2><span class="badge">{esc(d["status"])}</span><p><a href="/admin">Volver</a></p></div>')
         else:self.error('Página no encontrada.',404)
     def track(self,d=None):
-        f=self.form('/track','<label for="code">Código del pedido</label><input id="code" name="code" required><label for="token">Clave privada</label><input id="token" name="token" required><p><button>Consultar</button></p>'); result=f'<div class="alert ok">{esc(d["code"])} · {esc(d["status"])} · Recojo {esc(d["slot"])}</div>' if d else ''; self.page('Consultar pedido',f'<div class="panel"><h1>Consulta tu pedido</h1>{result}{f}</div>')
+        f=self.form('/track','<label for="code">Código del pedido</label><input id="code" name="code" required><label for="token">Clave privada</label><input id="token" name="token" required><p><button>Consultar</button></p>'); result=f'<div class="alert ok" role="alert">{esc(d["code"])} · {esc(d["status"])} · Recojo {esc(d["slot"])}</div>' if d else ''; self.page('Consultar pedido',f'<div class="panel"><h1>Consulta tu pedido</h1>{result}{f}</div>')
     def do_POST(self):
         self.setup_session(); p=urlsplit(self.path).path
         try:

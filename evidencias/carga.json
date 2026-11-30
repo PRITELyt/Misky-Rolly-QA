@@ -8,28 +8,28 @@
       "concurrencia_max": 5,
       "solicitudes": 100,
       "errores": 0,
-      "p95_ms": 32.8,
-      "promedio_ms": 25.09,
-      "duracion_s": 0.554,
-      "rps": 180.38
+      "p95_ms": 30.51,
+      "promedio_ms": 17.73,
+      "duracion_s": 0.38,
+      "rps": 263.3
     },
     {
       "concurrencia_max": 10,
       "solicitudes": 100,
       "errores": 0,
-      "p95_ms": 68.62,
-      "promedio_ms": 53.35,
-      "duracion_s": 0.557,
-      "rps": 179.69
+      "p95_ms": 38.17,
+      "promedio_ms": 26.3,
+      "duracion_s": 0.274,
+      "rps": 364.84
     },
     {
       "concurrencia_max": 20,
       "solicitudes": 100,
       "errores": 0,
-      "p95_ms": 517.4,
-      "promedio_ms": 100.19,
-      "duracion_s": 0.608,
-      "rps": 164.56
+      "p95_ms": 505.66,
+      "promedio_ms": 66.28,
+      "duracion_s": 0.595,
+      "rps": 168.16
     }
   ]
 }

@@ -1,0 +1,12 @@
+Catálogo: OK
+Carrito y total: OK
+Validación de contacto: OK
+Confirmación: OK
+Ingreso y administración: OK
+Transiciones y entrega: OK
+Consulta privada: OK
+Catálogo adaptable 360px: OK
+Catálogo adaptable 768px: OK
+Catálogo adaptable 1366px: OK
+Inicio de navegación por teclado: OK (parcial)
+Navegador Chromium 159.0.8154.6

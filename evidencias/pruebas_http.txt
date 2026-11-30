@@ -36,6 +36,6 @@ test_U03_validacion (test_misky.QA.test_U03_validacion) ... ok
 test_U04_precio (test_misky.QA.test_U04_precio) ... ok
 
 ----------------------------------------------------------------------
-Ran 36 tests in 7.300s
+Ran 36 tests in 7.888s
 
 OK
