@@ -1,0 +1,47 @@
+{
+  "sintaxis": "válida",
+  "funciones": 28,
+  "funciones_con_mas_decisiones": [
+    {
+      "funcion": "do_GET",
+      "linea": 108,
+      "decisiones_aprox": 32
+    },
+    {
+      "funcion": "do_POST",
+      "linea": 157,
+      "decisiones_aprox": 21
+    },
+    {
+      "funcion": "place",
+      "linea": 59,
+      "decisiones_aprox": 5
+    },
+    {
+      "funcion": "validate",
+      "linea": 27,
+      "decisiones_aprox": 4
+    },
+    {
+      "funcion": "order",
+      "linea": 54,
+      "decisiones_aprox": 4
+    },
+    {
+      "funcion": "__init__",
+      "linea": 35,
+      "decisiones_aprox": 3
+    },
+    {
+      "funcion": "cents",
+      "linea": 18,
+      "decisiones_aprox": 2
+    },
+    {
+      "funcion": "quantity",
+      "linea": 24,
+      "decisiones_aprox": 1
+    }
+  ],
+  "limitacion": "Conteo aproximado de nodos AST; no es complejidad ciclomática formal ni análisis de seguridad exhaustivo."
+}

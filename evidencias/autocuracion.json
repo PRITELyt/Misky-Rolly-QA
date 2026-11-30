@@ -1,0 +1,23 @@
+[
+  {
+    "caso": "original",
+    "esperado": "confirm",
+    "obtenido": "confirm",
+    "decision": "selector original",
+    "aprobado": true
+  },
+  {
+    "caso": "id cambiado",
+    "esperado": "final-v2",
+    "obtenido": "final-v2",
+    "decision": "alternativa sugerida; requiere revisar aserción",
+    "aprobado": true
+  },
+  {
+    "caso": "ambigüedad",
+    "esperado": null,
+    "obtenido": null,
+    "decision": "revisión humana",
+    "aprobado": true
+  }
+]

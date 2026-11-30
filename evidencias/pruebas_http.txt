@@ -1,0 +1,41 @@
+test_C01_login_logout (test_misky.QA.test_C01_login_logout) ... ok
+test_C02_csrf (test_misky.QA.test_C02_csrf) ... ok
+test_C03_agotado (test_misky.QA.test_C03_agotado) ... ok
+test_C04_horario (test_misky.QA.test_C04_horario) ... ok
+test_C05_entrega_completa (test_misky.QA.test_C05_entrega_completa) ... ok
+test_F01_catalogo (test_misky.QA.test_F01_catalogo) ... ok
+test_F02_detalle (test_misky.QA.test_F02_detalle) ... ok
+test_F03_agregar (test_misky.QA.test_F03_agregar) ... ok
+test_F04_cantidades_invalidas (test_misky.QA.test_F04_cantidades_invalidas) ... ok
+test_F05_actualizar (test_misky.QA.test_F05_actualizar) ... ok
+test_F06_quitar (test_misky.QA.test_F06_quitar) ... ok
+test_F07_total (test_misky.QA.test_F07_total) ... ok
+test_F08_recalculo (test_misky.QA.test_F08_recalculo) ... ok
+test_F09_datos_validos (test_misky.QA.test_F09_datos_validos) ... ok
+test_F10_vacio (test_misky.QA.test_F10_vacio) ... ok
+test_F11_contacto (test_misky.QA.test_F11_contacto) ... ok
+test_F12_confirmacion (test_misky.QA.test_F12_confirmacion) ... ok
+test_F13_persistencia (test_misky.QA.test_F13_persistencia) ... ok
+test_F14_duplicado (test_misky.QA.test_F14_duplicado) ... ok
+test_F15_estado (test_misky.QA.test_F15_estado) ... ok
+test_F16_admin (test_misky.QA.test_F16_admin) ... ok
+test_F17_transicion (test_misky.QA.test_F17_transicion) ... ok
+test_F18_transicion_invalida (test_misky.QA.test_F18_transicion_invalida) ... ok
+test_F19_autorizacion (test_misky.QA.test_F19_autorizacion) ... ok
+test_F20_vacio (test_misky.QA.test_F20_vacio) ... ok
+test_I01_mock_notificador (test_misky.QA.test_I01_mock_notificador) ... ok
+test_I02_stub_notificador (test_misky.QA.test_I02_stub_notificador) ... ok
+test_I03_idempotencia (test_misky.QA.test_I03_idempotencia) ... ok
+test_NF06_entrada (test_misky.QA.test_NF06_entrada) ... ok
+test_NF07_roles (test_misky.QA.test_NF07_roles) ... ok
+test_NF08_privacidad (test_misky.QA.test_NF08_privacidad) ... ok
+test_NF09_reintento (test_misky.QA.test_NF09_reintento) ... ok
+test_U01_cantidad (test_misky.QA.test_U01_cantidad) ... ok
+test_U02_total (test_misky.QA.test_U02_total) ... ok
+test_U03_validacion (test_misky.QA.test_U03_validacion) ... ok
+test_U04_precio (test_misky.QA.test_U04_precio) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 7.300s
+
+OK

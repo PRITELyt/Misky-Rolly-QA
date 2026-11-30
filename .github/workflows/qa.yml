@@ -1,0 +1,32 @@
+name: QA Misky Rolly
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install coverage playwright bandit
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m compileall -q app.py test_misky.py
+      - run: python -m coverage run --branch --source=app -m unittest -v test_misky
+      - run: python -m coverage report --fail-under=85
+      - run: python -m coverage json -o evidencias/cobertura.json
+      - run: python analisis_estatico.py
+      - run: bandit -f json -o evidencias/bandit.json app.py
+        continue-on-error: true
+      - run: python autocuracion.py
+      - run: python pruebas_navegador.py
+      - run: python pruebas_carga.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidencias-qa
+          path: evidencias/

@@ -1,0 +1,17 @@
+MISKY ROLLY | PROTOTIPO ACADÉMICO
+=================================
+1. Extrae TODO el ZIP a una carpeta de tu computadora Windows.
+2. Necesitas Python 3.10 o superior. No se requieren librerías para abrir el sistema. Si no está instalado, descárgalo de https://www.python.org/downloads/ y marca Add Python to PATH.
+3. Haz doble clic en ABRIR_MISKY_ROLLY.bat. Se abrirá el navegador en http://127.0.0.1:8000. Si no abre, escribe la dirección manualmente. No cierres la consola mientras uses el sistema.
+4. Catálogo: agrega 2 Vainilla artesanal y 1 Chocolate intenso. Total S/ 28.00. Usa nombre Usuario Prueba, celular 999000111 (dato sintético) y horario 13:00. No uses datos reales. Confirma, copia código y clave privada de consulta.
+5. Administración: contraseña Misky2026! (solo demostración local). Ver pedido y cambiar de Pendiente a En preparación, Listo para recojo y Entregado. Consulta el pedido con el código y la clave.
+6. Para cerrar: vuelve a la consola y presiona Ctrl+C. La base misky.sqlite3 conserva los pedidos. Para reiniciar datos de ensayo, cierra la aplicación y borra ese archivo; se recreará al abrir.
+7. PRUEBAS_RAPIDAS.bat: ejecuta 36 pruebas HTTP y unitarias/integración, análisis estático, demostración ML y carga corta, sin librerías externas. Los registros quedan en evidencias.
+8. PRUEBAS_NAVEGADOR.bat: instala Playwright y coverage (requiere internet), descarga Chromium y ejecuta el recorrido de interfaz y genera las capturas PNG. Si falla, revisa la consola y usa la guía para capturas manuales. No hay necesidad de modificar el código para abrir el sistema.
+9. ABRIR_REPORTE_QA.bat: abre un resumen HTML de los resultados de preparación. Los archivos de evidencia son auténticos de la ejecución en un entorno Linux, no de tu PC. Actualiza los resultados del informe si ejecutas las pruebas de nuevo.
+10. Pipeline: crea un repositorio en GitHub, sube los archivos del proyecto (incluyendo la carpeta .github), entra a Actions y ejecuta QA Misky Rolly. El YAML está preparado; no se ha ejecutado en la nube. No subas bases reales ni contraseñas personales. La publicación de la aplicación en internet NO forma parte del prototipo.
+
+CAPTURAS RECOMENDADAS (Windows: Win+Shift+S)
+01 Catálogo con sabores. 02 Carrito con total S/ 28.00. 03 Contacto inválido y mensaje. 04 Datos válidos y horario. 05 Confirmación (solo datos de ensayo). 06 Acceso administrativo. 07 Panel con pedido. 08 Estado Entregado. 09 Consulta de estado. 10 Vista móvil (F12, modo dispositivo). 11 Consola de pruebas (OK). 12 Cobertura. 13 Carga. 14 Análisis estático y demo de autocuración. 15 Actions en GitHub cuando esté ejecutado.
+
+LIMITACIONES: prototipo local, catálogo y precios de ejemplo; no representa operaciones reales de la heladería. No hay pasarela de pago ni reparto. Autenticación local de demostración, no adecuada para producción pública sin endurecimiento. Las pruebas HTTP no sustituyen las pruebas visuales, carga prolongada, auditoría de seguridad, aceptación del negocio ni CI en nube. El clasificador Naive Bayes demuestra recuperación de un selector con datos sintéticos; no es Testim ni una herramienta comercial.

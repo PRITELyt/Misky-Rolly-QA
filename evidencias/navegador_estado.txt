@@ -1,0 +1,1 @@
+No ejecutado: Chromium del entorno de preparación rechazó la navegación a 127.0.0.1 con net::ERR_BLOCKED_BY_ADMINISTRATOR. No se obtuvieron capturas de navegador en este entorno. Ejecutar PRUEBAS_NAVEGADOR.bat en la computadora del equipo. Las capturas de esa ejecución se guardarán en esta carpeta.

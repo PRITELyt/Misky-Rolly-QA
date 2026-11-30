@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>QA | Misky Rolly</title><style>body{font:16px system-ui;background:#fff7f3;color:#352a31;margin:0}main{max-width:1050px;margin:auto;padding:35px}h1{color:#94395c}.cards{display:flex;gap:15px;flex-wrap:wrap}.card,section{background:white;border:1px solid #e7d8d2;border-radius:16px;padding:20px;margin:12px 0}.card{flex:1}strong{font-size:34px;color:#94395c;display:block}td,th{padding:12px;border-bottom:1px solid #ddd;text-align:left}table{width:100%;border-collapse:collapse}pre{overflow:auto;font-size:13px}small{color:#6b6064}</style><main><h1>Misky Rolly | Reporte de QA</h1><p>Resultados obtenidos en el entorno de preparación Linux. No representan una ejecución en Windows ni en la nube.</p><div class="cards"><div class="card"><strong>36/36</strong>Pruebas automatizadas HTTP, unitarias e integración</div><div class="card"><strong>96.3%</strong>Cobertura de sentencias</div><div class="card"><strong>79.7%</strong>Cobertura de ramas</div></div><section><h2>Carga corta local: GET catálogo</h2><table><tr><th>Concurrencia máx.</th><th>Solicitudes</th><th>Errores</th><th>P95 (ms)</th><th>Promedio (ms)</th></tr><tr><td>5</td><td>100</td><td>0</td><td>33.64</td><td>11.17</td></tr><tr><td>10</td><td>100</td><td>0</td><td>56.09</td><td>57.37</td></tr><tr><td>20</td><td>100</td><td>0</td><td>1031.43</td><td>147.86</td></tr></table><p>No equivale a la carga de 5 minutos sobre la confirmación del pedido.</p></section><section><h2>Registro de pruebas</h2><pre>test_C01_login_logout (test_misky.QA.test_C01_login_logout) ... ok
+test_C02_csrf (test_misky.QA.test_C02_csrf) ... ok
+test_C03_agotado (test_misky.QA.test_C03_agotado) ... ok
+test_C04_horario (test_misky.QA.test_C04_horario) ... ok
+test_C05_entrega_completa (test_misky.QA.test_C05_entrega_completa) ... ok
+test_F01_catalogo (test_misky.QA.test_F01_catalogo) ... ok
+test_F02_detalle (test_misky.QA.test_F02_detalle) ... ok
+test_F03_agregar (test_misky.QA.test_F03_agregar) ... ok
+test_F04_cantidades_invalidas (test_misky.QA.test_F04_cantidades_invalidas) ... ok
+test_F05_actualizar (test_misky.QA.test_F05_actualizar) ... ok
+test_F06_quitar (test_misky.QA.test_F06_quitar) ... ok
+test_F07_total (test_misky.QA.test_F07_total) ... ok
+test_F08_recalculo (test_misky.QA.test_F08_recalculo) ... ok
+test_F09_datos_validos (test_misky.QA.test_F09_datos_validos) ... ok
+test_F10_vacio (test_misky.QA.test_F10_vacio) ... ok
+test_F11_contacto (test_misky.QA.test_F11_contacto) ... ok
+test_F12_confirmacion (test_misky.QA.test_F12_confirmacion) ... ok
+test_F13_persistencia (test_misky.QA.test_F13_persistencia) ... ok
+test_F14_duplicado (test_misky.QA.test_F14_duplicado) ... ok
+test_F15_estado (test_misky.QA.test_F15_estado) ... ok
+test_F16_admin (test_misky.QA.test_F16_admin) ... ok
+test_F17_transicion (test_misky.QA.test_F17_transicion) ... ok
+test_F18_transicion_invalida (test_misky.QA.test_F18_transicion_invalida) ... ok
+test_F19_autorizacion (test_misky.QA.test_F19_autorizacion) ... ok
+test_F20_vacio (test_misky.QA.test_F20_vacio) ... ok
+test_I01_mock_notificador (test_misky.QA.test_I01_mock_notificador) ... ok
+test_I02_stub_notificador (test_misky.QA.test_I02_stub_notificador) ... ok
+test_I03_idempotencia (test_misky.QA.test_I03_idempotencia) ... ok
+test_NF06_entrada (test_misky.QA.test_NF06_entrada) ... ok
+test_NF07_roles (test_misky.QA.test_NF07_roles) ... ok
+test_NF08_privacidad (test_misky.QA.test_NF08_privacidad) ... ok
+test_NF09_reintento (test_misky.QA.test_NF09_reintento) ... ok
+test_U01_cantidad (test_misky.QA.test_U01_cantidad) ... ok
+test_U02_total (test_misky.QA.test_U02_total) ... ok
+test_U03_validacion (test_misky.QA.test_U03_validacion) ... ok
+test_U04_precio (test_misky.QA.test_U04_precio) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.328s
+
+OK
+</pre></section><section><h2>Análisis estático básico</h2><pre>{
+  &quot;sintaxis&quot;: &quot;válida&quot;,
+  &quot;funciones&quot;: 28,
+  &quot;funciones_con_mas_decisiones&quot;: [
+    {
+      &quot;funcion&quot;: &quot;do_GET&quot;,
+      &quot;linea&quot;: 108,
+      &quot;decisiones_aprox&quot;: 32
+    },
+    {
+      &quot;funcion&quot;: &quot;do_POST&quot;,
+      &quot;linea&quot;: 157,
+      &quot;decisiones_aprox&quot;: 21
+    },
+    {
+      &quot;funcion&quot;: &quot;place&quot;,
+      &quot;linea&quot;: 59,
+      &quot;decisiones_aprox&quot;: 5
+    },
+    {
+      &quot;funcion&quot;: &quot;validate&quot;,
+      &quot;linea&quot;: 27,
+      &quot;decisiones_aprox&quot;: 4
+    },
+    {
+      &quot;funcion&quot;: &quot;order&quot;,
+      &quot;linea&quot;: 54,
+      &quot;decisiones_aprox&quot;: 4
+    },
+    {
+      &quot;funcion&quot;: &quot;__init__&quot;,
+      &quot;linea&quot;: 35,
+      &quot;decisiones_aprox&quot;: 3
+    },
+    {
+      &quot;funcion&quot;: &quot;cents&quot;,
+      &quot;linea&quot;: 18,
+      &quot;decisiones_aprox&quot;: 2
+    },
+    {
+      &quot;funcion&quot;: &quot;quantity&quot;,
+      &quot;linea&quot;: 24,
+      &quot;decisiones_aprox&quot;: 1
+    }
+  ],
+  &quot;limitacion&quot;: &quot;Conteo aproximado de nodos AST; no es complejidad ciclomática formal ni análisis de seguridad exhaustivo.&quot;
+}</pre></section><section><h2>Demostración de recuperación de selector</h2><pre>[
+  {
+    &quot;caso&quot;: &quot;original&quot;,
+    &quot;esperado&quot;: &quot;confirm&quot;,
+    &quot;obtenido&quot;: &quot;confirm&quot;,
+    &quot;decision&quot;: &quot;selector original&quot;,
+    &quot;aprobado&quot;: true
+  },
+  {
+    &quot;caso&quot;: &quot;id cambiado&quot;,
+    &quot;esperado&quot;: &quot;final-v2&quot;,
+    &quot;obtenido&quot;: &quot;final-v2&quot;,
+    &quot;decision&quot;: &quot;alternativa sugerida; requiere revisar aserción&quot;,
+    &quot;aprobado&quot;: true
+  },
+  {
+    &quot;caso&quot;: &quot;ambigüedad&quot;,
+    &quot;esperado&quot;: null,
+    &quot;obtenido&quot;: null,
+    &quot;decision&quot;: &quot;revisión humana&quot;,
+    &quot;aprobado&quot;: true
+  }
+]</pre></section><section><h2>Pendientes</h2><p>Pruebas de navegador, GitHub Actions, análisis Bandit en nube, aceptación de usuario y carga prolongada. Este reporte es un resumen estático de la ejecución inicial.</p></section></main></html>

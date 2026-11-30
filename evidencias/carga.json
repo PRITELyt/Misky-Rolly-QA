@@ -1,0 +1,35 @@
+{
+  "alcance": "Solo GET catálogo; prueba corta local, no equivale a 5 minutos ni flujo de confirmación",
+  "entorno": "Windows-10-10.0.22621-SP0",
+  "python": "3.11.9",
+  "cpu_logicas": 8,
+  "resultados": [
+    {
+      "concurrencia_max": 5,
+      "solicitudes": 100,
+      "errores": 0,
+      "p95_ms": 32.8,
+      "promedio_ms": 25.09,
+      "duracion_s": 0.554,
+      "rps": 180.38
+    },
+    {
+      "concurrencia_max": 10,
+      "solicitudes": 100,
+      "errores": 0,
+      "p95_ms": 68.62,
+      "promedio_ms": 53.35,
+      "duracion_s": 0.557,
+      "rps": 179.69
+    },
+    {
+      "concurrencia_max": 20,
+      "solicitudes": 100,
+      "errores": 0,
+      "p95_ms": 517.4,
+      "promedio_ms": 100.19,
+      "duracion_s": 0.608,
+      "rps": 164.56
+    }
+  ]
+}

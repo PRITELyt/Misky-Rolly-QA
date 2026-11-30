@@ -1,0 +1,14 @@
+__pycache__/
+.coverage
+*.sqlite3
+*.db
+.venv/
+
+
+.env
+.env.*
+!.env.example
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
